@@ -11,6 +11,8 @@ import HistoryPage from './pages/HistoryPage';
 import FavoritesPage from './pages/FavoritesPage';
 import AchievementsPage from './pages/AchievementsPage';
 import SettingsPage from './pages/SettingsPage';
+import { useEffect } from "react";
+import { api } from "./services/api";
 import { Sparkles, CheckCircle, Info } from 'lucide-react';
 
 const NotificationToast = () => {
@@ -64,6 +66,15 @@ function AppLayout() {
 }
 
 export default function App() {
+  useEffect(() => {
+    api.health()
+      .then((data) => {
+        console.log("Backend connected:", data);
+      })
+      .catch((error) => {
+        console.error("Backend connection failed:", error);
+      });
+  }, []);
   return (
     <AppProvider>
       <Router>
