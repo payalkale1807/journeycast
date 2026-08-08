@@ -1,0 +1,214 @@
+{
+  "user": {
+    "name": "Explorer Alex",
+    "title": "Master Navigator",
+    "level": 12,
+    "currentXp": 860,
+    "nextLevelXp": 1200,
+    "streakDays": 7,
+    "avatar": "pixel_explorer",
+    "stats": {
+      "journeys": 24,
+      "hoursLearned": 18.5,
+      "topicsExplored": 14,
+      "podcastsCreated": 7
+    }
+  },
+  "travelPresets": [
+    { "name": "Work Commute (Downtown)", "distanceKm": 14.5, "durationMin": 35 },
+    { "name": "Tokyo to Kyoto Bullet Train", "distanceKm": 450.0, "durationMin": 135 },
+    { "name": "Roadtrip to Mountain Valley", "distanceKm": 180.2, "durationMin": 110 },
+    { "name": "Morning Park Jog", "distanceKm": 5.2, "durationMin": 25 },
+    { "name": "Flight to London", "distanceKm": 5540.0, "durationMin": 420 },
+    { "name": "Subway Ride Home", "distanceKm": 8.4, "durationMin": 20 }
+  ],
+  "learningTopics": [
+    { "id": "ai", "label": "Artificial Intelligence", "icon": "Brain", "category": "Tech" },
+    { "id": "sys", "label": "System Design", "icon": "Cpu", "category": "Tech" },
+    { "id": "ml", "label": "Machine Learning", "icon": "Sparkles", "category": "Tech" },
+    { "id": "cyber", "label": "Cyber Security", "icon": "ShieldCheck", "category": "Tech" },
+    { "id": "cook", "label": "Gourmet Cooking", "icon": "Utensils", "category": "Lifestyle" },
+    { "id": "hist", "label": "Ancient Civilizations", "icon": "Scroll", "category": "History" },
+    { "id": "fin", "label": "Personal Finance", "icon": "Coins", "category": "Finance" },
+    { "id": "space", "label": "Astrophysics & Space", "icon": "Rocket", "category": "Science" }
+  ],
+  "podcastStyles": [
+    {
+      "id": "documentary",
+      "name": "Documentary",
+      "tagline": "Deep immersive storytelling & rich historical context",
+      "icon": "Film",
+      "badge": "Popular",
+      "tone": "Engaging & Epic"
+    },
+    {
+      "id": "study",
+      "name": "Study",
+      "tagline": "Structured, clear breakdown of key terms & concepts",
+      "icon": "BookOpen",
+      "badge": "Academic",
+      "tone": "Focused & Educational"
+    },
+    {
+      "id": "interview",
+      "name": "Interview",
+      "tagline": "Dynamic Q&A discussion between host and guest experts",
+      "icon": "Mic",
+      "badge": "Conversational",
+      "tone": "Lively & Interactive"
+    },
+    {
+      "id": "revision",
+      "name": "Revision",
+      "tagline": "Fast key takeaways, flashcard-style summary bullets",
+      "icon": "Pencil",
+      "badge": "Quick Review",
+      "tone": "Concise & Direct"
+    },
+    {
+      "id": "crash_course",
+      "name": "Crash Course",
+      "tagline": "High energy intro from zero to basic mastery in minutes",
+      "icon": "Zap",
+      "badge": "Fast Track",
+      "tone": "Upbeat & High Energy"
+    }
+  ],
+  "voices": [
+    { "id": "v1", "name": "Professor Sage", "gender": "Male", "accent": "British", "trait": "Calm & Scholarly" },
+    { "id": "v2", "name": "Aria Spark", "gender": "Female", "accent": "American", "trait": "Upbeat & Energetic" },
+    { "id": "v3", "name": "Captain Jax", "gender": "Male", "accent": "Australian", "trait": "Adventurous & Warm" },
+    { "id": "v4", "name": "Luna Echo", "gender": "Female", "accent": "Global Soft", "trait": "Relaxing & Cozy" }
+  ],
+  "recentPodcasts": [
+    {
+      "id": "pod-101",
+      "title": "Cyber Security Basics & Threat Defense",
+      "topic": "Cyber Security",
+      "style": "Documentary Style",
+      "duration": "45:00",
+      "durationSec": 2700,
+      "createdDate": "06 Jul 2026",
+      "thumbnail": "shield",
+      "isFavorite": true,
+      "voice": "Professor Sage",
+      "destination": "Downtown Commute (35m)",
+      "transcript": [
+        { "time": 0, "text": "Welcome to JourneyCast! Today, we step into the digital fortress of Cyber Security." },
+        { "time": 6, "text": "Imagine your software as a ancient pixel castle with high stone walls and heavy iron gates." },
+        { "time": 13, "text": "Threat actors search for hidden trapdoors, unpatched weaknesses, or unguarded ports." },
+        { "time": 20, "text": "By applying Defense-in-Depth, we wrap our system in multiple security layers—firewalls, encryption, and strict identity checks." },
+        { "time": 28, "text": "Always verify credentials before granting root access to the kingdom's treasury!" },
+        { "time": 35, "text": "Stay vigilant, Explorer, and keep your encryption keys safe!" }
+      ]
+    },
+    {
+      "id": "pod-102",
+      "title": "Introduction to Artificial Intelligence & Neural Nets",
+      "topic": "Artificial Intelligence",
+      "style": "Study Style",
+      "duration": "38:22",
+      "durationSec": 2302,
+      "createdDate": "04 Jul 2026",
+      "thumbnail": "brain",
+      "isFavorite": false,
+      "voice": "Aria Spark",
+      "destination": "Kyoto Bullet Train (135m)",
+      "transcript": [
+        { "time": 0, "text": "Greetings Explorer! Ready to unravel the inner workings of Neural Networks?" },
+        { "time": 5, "text": "Artificial Intelligence mimics biological neurons using weighted mathematical connections." },
+        { "time": 12, "text": "Inputs flow through hidden layers, transforming raw pixels and speech into structured knowledge." },
+        { "time": 20, "text": "Through Backpropagation and Gradient Descent, the model refines its predictions step by step." },
+        { "time": 28, "text": "Soon, AI becomes a powerful companion on your learning adventures!" }
+      ]
+    },
+    {
+      "id": "pod-103",
+      "title": "Database Management Systems & Distributed Storage",
+      "topic": "System Design",
+      "style": "Crash Course Style",
+      "duration": "32:10",
+      "durationSec": 1930,
+      "createdDate": "01 Jul 2026",
+      "thumbnail": "database",
+      "isFavorite": true,
+      "voice": "Captain Jax",
+      "destination": "Subway Ride (20m)",
+      "transcript": [
+        { "time": 0, "text": "Ahoy Explorer! Let's dive deep into Databases and ACID properties!" },
+        { "time": 6, "text": "Atomicity ensures all database steps complete or none at all—no half-written scroll entries." },
+        { "time": 14, "text": "Consistency keeps relational constraints valid, while Isolation prevents concurrent transaction collisions." },
+        { "time": 22, "text": "Durability guarantees your hard-earned XP and data persist safely even through system reboots." }
+      ]
+    },
+    {
+      "id": "pod-104",
+      "title": "Secrets of Ancient Civilizations: The Silk Road",
+      "topic": "Ancient Civilizations",
+      "style": "Interview Style",
+      "duration": "28:45",
+      "durationSec": 1725,
+      "createdDate": "28 Jun 2026",
+      "thumbnail": "scroll",
+      "isFavorite": false,
+      "voice": "Professor Sage",
+      "destination": "Mountain Valley Roadtrip (110m)",
+      "transcript": [
+        { "time": 0, "text": "Today we explore ancient trade routes across oasis cities and mountain passes." },
+        { "time": 7, "text": "Merchants traded silk, spices, porcelain, and profound philosophical ideas across continents." }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "First Journey",
+      "description": "Calculated your very first travel learning route",
+      "icon": "MapPin",
+      "progress": 1,
+      "maxProgress": 1,
+      "unlocked": true,
+      "rewardXp": 50
+    },
+    {
+      "id": "ach-2",
+      "title": "Knowledge Seeker",
+      "description": "Created 5 AI podcasts on various topics",
+      "icon": "BookOpen",
+      "progress": 5,
+      "maxProgress": 5,
+      "unlocked": true,
+      "rewardXp": 150
+    },
+    {
+      "id": "ach-3",
+      "title": "Streak Master",
+      "description": "Maintained a 7-day consecutive learning streak",
+      "icon": "Flame",
+      "progress": 7,
+      "maxProgress": 7,
+      "unlocked": true,
+      "rewardXp": 200
+    },
+    {
+      "id": "ach-4",
+      "title": "Polymath",
+      "description": "Explore topics across 3 different categories",
+      "icon": "Compass",
+      "progress": 2,
+      "maxProgress": 3,
+      "unlocked": false,
+      "rewardXp": 300
+    },
+    {
+      "id": "ach-5",
+      "title": "Grand Explorer",
+      "description": "Accumulate over 20 hours of podcast listening",
+      "icon": "Trophy",
+      "progress": 18,
+      "maxProgress": 20,
+      "unlocked": false,
+      "rewardXp": 500
+    }
+  ]
+}
